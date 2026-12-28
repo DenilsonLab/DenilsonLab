@@ -1,79 +1,41 @@
-<h1 align="center">👨‍💻 Hola 👋, yo soy Denilson Arguello</h1>
-<h3 align="center">Un desarrollador web de Paraguay 🇵🇾 apasionado por la tecnología, la programación y los desafíos</h3>
-
 <p align="center">
-  <a href="https://eirete.us" target="_blank"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&duration=4000&pause=1000&color=F7DF1E&center=true&vCenter=true&width=440&lines=Desarrollador+Fullstack;Creando+mi+proyecto+actual+eirete.us" /></a>
+  <a href="https://www.denilson.me">
+    <img src="assets/banner.svg" alt="Denilson Arguello, desarrollador web en Paraguay" width="100%" />
+  </a>
 </p>
 
----
+Hola 👋 Soy Denilson, desarrollador web freelance en Paraguay 🇵🇾. Hago sitios, aplicaciones a medida e integraciones con **PHP, WordPress, React y Node.js**. También formo parte del equipo de [OnlineHelp](https://onlinehelp.team/).
 
-### 🚀 Sobre mí
-
-- 🔭 Actualmente trabajo como **Freelancer**  
-- 🌱 Aprendiendo **react.js** y **typescript**  
-- 🛠️ Creo soluciones a medida
-- 📬 Puedes preguntarme sobre **PHP, JavaScript, CSS y Wordpress** 
-- 📄 Mira mis trabajos en 👉 [denilson.me](https://denilson.me/)
-
----
-
-### 🧪 Proyectos actuales
-
-🎯 **Rediseño de mi sitio personal** — [denilson.me](https://denilson.me)  
-Un sitio creativo, moderno y rápido para mostrar mis trabajos, proyectos personales y blog técnico.  
-🧰 Tecnologías: React, Markdown, CSS animado, Vercel, Typescript
-
-🧱 **Componentes UI Reusables en React**  
-Pequeña librería de componentes para acelerar mis futuros proyectos React.  
-🎨 Enfoque en accesibilidad, diseño minimalista y usabilidad.
-
----
-
-### 🌍 Encuéntrame en la web
-
-<p align="left">
-  <a href="mailto:denilsonn1998@gmail.com"><img src="https://img.shields.io/badge/-Correo-EA4335?style=flat-square&logo=gmail&logoColor=white"/></a>
-  <a href="https://codepen.io/denilsonlab" target="blank"><img src="https://img.shields.io/badge/CodePen-000000?style=flat-square&logo=codepen&logoColor=white" /></a>
-  <a href="https://dev.to/dlab" target="blank"><img src="https://img.shields.io/badge/Dev.to-0A0A0A?style=flat-square&logo=devdotto&logoColor=white" /></a>
-  <a href="https://x.com/eireteus" target="blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat-square&logo=twitter&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/dlabb/" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" /></a>
+<p>
+  <a href="https://www.denilson.me"><img src="https://img.shields.io/badge/Portafolio-denilson.me-1F2A5A?style=flat-square" alt="Portafolio: denilson.me" /></a>
+  <a href="mailto:hello@denilson.me"><img src="https://img.shields.io/badge/Correo-hello@denilson.me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Correo: hello@denilson.me" /></a>
+  <a href="https://www.linkedin.com/in/denilsn/"><img src="https://img.shields.io/badge/LinkedIn-denilsn-0A66C2?style=flat-square" alt="LinkedIn: denilsn" /></a>
 </p>
 
----
+## 🚀 Proyectos
 
-### 🛠️ Tecnologías favoritas
+| Proyecto | Qué es | Tecnologías |
+| --- | --- | --- |
+| **[Loudcover](https://github.com/DenilsonLab/Loudcover)** | Librería sin dependencias que dibuja portadas SVG distintas en cada visita. [Demo](https://denilsonlab.github.io/Loudcover/) · [npm](https://www.npmjs.com/package/loudcover) | JavaScript, SVG, Node.js |
+| **[Karuplan](https://www.karuplan.com/)** | Recetas de la comunidad, menús semanales y lista de compras. | React, Tailwind CSS, Cloudinary |
+| **[Qlinnt](https://qlinnt.com/)** | Revisa sitios creados con IA: errores técnicos, SEO, accesibilidad y rendimiento. | React, Tailwind CSS |
+| **[LED Sync](https://github.com/DenilsonLab/led-controller)** | Sincroniza tiras LED Bluetooth con la música de YouTube desde el navegador. | JavaScript, Web Bluetooth, Web Audio |
+| **[denilson.me](https://github.com/DenilsonLab/denilson.me)** | El código de mi portafolio, en español e inglés. | React, TypeScript, Vite, Tailwind CSS |
 
-<p align="left">
-  <img src="https://img.shields.io/badge/-JavaScript-F7DF1E?logo=javascript&logoColor=000" />
-  <img src="https://img.shields.io/badge/-Vue.js-42b883?logo=vue.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Node.js-339933?logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/-React-61DAFB?logo=react&logoColor=000" />
-  <img src="https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white" />
-  <img src="https://img.shields.io/badge/-MySQL-4479A1?logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/-HTML5-E34F26?logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/-CSS3-1572B6?logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Sass-CC6699?logo=sass&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Laravel-FF2D20?logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Linux-FCC624?logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/-Git-F05032?logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/-PostgreSQL-336791?logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Figma-F24E1E?logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/-Photoshop-31A8FF?logo=adobephotoshop&logoColor=white" />
-</p>
+El banner de arriba está hecho con Loudcover. Para tener una portada en tu página bastan dos líneas:
 
----
+```html
+<div data-loudcover style="height:60vh"></div>
+<script src="https://cdn.jsdelivr.net/npm/loudcover@2/loudcover.min.js"></script>
+```
 
-### 📦 Mis proyectos
+## 🛠️ Con qué trabajo
 
-📌 Todos mis proyectos están disponibles en:  
-📁 [GitHub](https://github.com/DenilsonLab)  
-💡 [Codepen](https://codepen.io/denilson-arguello)
+- **Frontend:** JavaScript, TypeScript, React, Vue.js, Tailwind CSS, Sass
+- **Backend:** PHP, Laravel, WordPress, Node.js
+- **Datos:** MySQL, PostgreSQL
+- **Herramientas:** Git, Linux, Docker, Vercel, Figma
 
-#### Y también los iré mostrando en:  
-🌐 [denilson.me](https://denilson.me)  
----
+## 📬 Hablemos
 
-<p align="center">
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYmc0c2k5Z2prODVvd3hiMjFpdThyMDVpMWo0YnVsY3QyZXJ5cWhtZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/sZPQXNBBN7mbDALod9/giphy.gif" width="200" />
-</p>
-
+¿Tienes un proyecto en mente? Escríbeme a [hello@denilson.me](mailto:hello@denilson.me). También estoy en [CodePen](https://codepen.io/denilsonlab) y [dev.to](https://dev.to/dlab).
