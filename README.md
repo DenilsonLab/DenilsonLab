@@ -43,12 +43,43 @@ Hola 👋 Soy desarrollador web freelance en Paraguay 🇵🇾. Hago sitios, apl
   </tr>
 </table>
 
+## 🐸 Juegos y herramientas en Blood
+
+<a href="https://frogs.denilson.me/"><img src="assets/red-frog.svg" alt="Red Frog Hunt: ranas rojas y una dorada saltan en un estanque mientras una red intenta atraparlas" width="100%" /></a>
+
+**Red Frog Hunt** es un juego multijugador para el navegador: de 2 a 8 personas cazan ranas en el mismo estanque durante 90 segundos. Está escrito en [Blood](https://blood-lang.org) y WebAssembly, y se apoya en tres proyectos míos que puedes usar en los tuyos: Redraw, red-sync y red-https.
+[Jugar](https://frogs.denilson.me/) · [Código](https://github.com/DenilsonLab/red-frog) · [Cómo se hizo](https://github.com/DenilsonLab/red-frog/blob/main/docs/HOW-IT-WAS-MADE.es.md)
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DenilsonLab/redraw"><img src="assets/redraw.svg" alt="Redraw: un procesador pinta un arcoíris" width="100%" /></a>
+      <p>Motor 2D que dibuja con el procesador, sin GPU ni dependencias. Sirve para programas de escritorio y juegos web. <a href="https://denilsonlab.github.io/redraw/web/">Probar los juegos</a><br /><sub>Blood, WebAssembly, JavaScript</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DenilsonLab/red-sync"><img src="assets/red-sync.svg" alt="red-sync: cuatro jugadores se mueven a la vez, unidos a un servidor" width="100%" /></a>
+      <p>Salas y estado en tiempo real para juegos multijugador. Tú escribes las reglas; se encarga de las salas, los jugadores y la reconexión.<br /><sub>Blood, WebSocket, JavaScript</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DenilsonLab/red-https"><img src="assets/red-https.svg" alt="red-https: archivos que pasan volando junto a un candado sonriente" width="100%" /></a>
+      <p>Servidor de archivos estáticos por HTTPS, rápido y estricto: solo TLS 1.3 y los archivos servidos desde la memoria.<br /><sub>Blood, TLS 1.3</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/DenilsonLab/redraw-card"><img src="assets/redraw-card.svg" alt="redraw-card: tarjetas de colores para compartir enlaces" width="100%" /></a>
+      <p>Crea la imagen que aparece al compartir un enlace, con un programa de 2 MB y sin abrir un navegador. Pinta con Redraw.<br /><sub>Blood</sub></p>
+    </td>
+  </tr>
+</table>
+
 ## 🚂 Con qué trabajo
 
 <img src="assets/tren.svg" alt="Un tren transporta los logos de las tecnologías que uso" width="100%" />
 
 - **Frontend:** JavaScript, TypeScript, React, Vue.js, Tailwind CSS, Sass
 - **Backend:** PHP, Laravel, WordPress, Node.js
+- **Juegos y gráficos:** Blood, WebAssembly
 - **Datos:** MySQL, PostgreSQL
 - **Herramientas:** Git, Linux, Docker, Vercel, Figma
 

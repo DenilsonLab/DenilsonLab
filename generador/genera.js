@@ -245,6 +245,93 @@ function sitio() {
     escena({ scene: 'space', palette: 'candy', seed: 6 }, W, H) + consola + nombre('denilson.me', 62));
 }
 
+// ---------- Proyectos en Blood ----------
+
+/** Rana de frente, centrada en 0,0 y apoyada en y = 40. */
+function rana(color, panza, brillo) {
+  const t = trazo(5);
+  return `<path d="M-50 34q-26-4-20-26 6-20 28-12zM50 34q26-4 20-26-6-20-28-12z" fill="${color}" ${t}/><path d="M-46 40h26M20 40h26" stroke="${TINTA}" stroke-width="15" stroke-linecap="round"/><path d="M-46 40h26M20 40h26" stroke="${color}" stroke-width="6" stroke-linecap="round"/>
+<path d="M-48 8q0-44 48-44t48 44q0 32-48 32T-48 8z" fill="${color}" ${t}/><path d="M-26 26q0-18 26-18t26 18q-8 11-26 11t-26-11z" fill="${panza}"/>
+<circle cx="-26" cy="-34" r="17" fill="${color}" ${t}/><circle cx="26" cy="-34" r="17" fill="${color}" ${t}/><g class="x-parpadea"><circle cx="-26" cy="-35" r="10" fill="#fff"/><circle cx="26" cy="-35" r="10" fill="#fff"/><circle cx="-24" cy="-34" r="5.5" fill="${TINTA}"/><circle cx="24" cy="-34" r="5.5" fill="${TINTA}"/></g>
+<path d="M-20-6q20 17 40 0" fill="none" ${trazo(5)}/><path d="M-37 14q-1-7 2-13" fill="none" stroke="${brillo}" stroke-width="6" stroke-linecap="round"/>`;
+}
+
+const nenufar = (x, y, r, flor = '') =>
+  `<g transform="translate(${x} ${y})"><path d="M0 0L${r * 0.5} ${-r * 0.36}A${r} ${r * 0.42} 0 1 1 ${r * 0.12} ${-r * 0.42}z" fill="#3fb86b" ${trazo(5)}/><path d="M0 0L${-r * 0.7} ${-r * 0.08}M0 0L${-r * 0.3} ${r * 0.28}M0 0L${r * 0.5} ${r * 0.2}" stroke="#2c8f50" stroke-width="5" stroke-linecap="round"/>${flor}</g>`;
+const FLOR = `<g transform="translate(-22 -12)"><path d="M0 0q-32-2-28-22 18 0 28 22zM0 0q32-2 28-22-18 0-28 22z" fill="#ff8fc0" ${trazo(4)}/><path d="M0 2q-20-20 0-42 20 22 0 42z" fill="#ffc4dd" ${trazo(4)}/></g>`;
+
+function redFrog() {
+  const onda = (x, y, r, i) =>
+    `<ellipse class="x-onda" style="animation-delay:-${i * 0.8}s" cx="${x}" cy="${y}" rx="${r}" ry="${r * 0.3}" fill="none" stroke="#b9f3ff" stroke-width="5"/>`;
+  const estrella = (x, y, i) =>
+    `<path class="x-late" style="animation-delay:-${i * 0.5}s" d="M${x} ${y - 15}l4 11 11 4-11 4-4 11-4-11-11-4 11-4z" fill="#fff7c2"/>`;
+  const red = `<g class="x-red"><path d="M0 0L62 128" stroke="${TINTA}" stroke-width="24" stroke-linecap="round"/><path d="M0 0L62 128" stroke="#c98a4b" stroke-width="12" stroke-linecap="round"/>
+<path d="M-82-22q4 84 62 92 58-16 64-96z" fill="#fff" fill-opacity=".55" ${trazo(5)}/><path d="M-60-16l22 80M-30-16l10 84M4-18l-16 84M-74 12h108M-62 42h82" stroke="${TINTA}" stroke-width="3.5" opacity=".6"/><ellipse cx="-19" cy="-24" rx="66" ry="19" fill="#fff" fill-opacity=".25" stroke="${TINTA}" stroke-width="18"/><ellipse cx="-19" cy="-24" rx="66" ry="19" fill="none" stroke="${NARANJA}" stroke-width="8"/></g>`;
+  lienzo('red-frog.svg', 1200, 400, 'Red Frog Hunt: ranas rojas y una dorada saltan en un estanque mientras una red intenta atraparlas',
+    escena({ scene: 'forest', palette: 'day', seed: 11 }, 1200, 675, { y: -215 }) +
+      `<path d="M-20 420V262q160-44 420-34t480-10 340 32v170z" fill="#7a4b2f" ${trazo(7)}/><path d="M-20 420V282q160-44 420-34t480-10 340 32v150z" fill="#1f9fc4" ${trazo(6)}/><path d="M60 300q40-12 80 0M470 282q40-12 80 0M1060 300q40-12 80 0M560 372q40-12 80 0" fill="none" stroke="#8fe6fb" stroke-width="6" stroke-linecap="round"/>` +
+      onda(690, 336, 90, 0) + onda(890, 316, 84, 1) + onda(1080, 350, 84, 2) +
+      nenufar(690, 334, 84) + nenufar(890, 312, 76, '') + nenufar(1080, 350, 80) + nenufar(560, 290, 42, FLOR) +
+      `<g transform="translate(690 290)"><g class="x-brinca">${rana('#ef4444', '#ffb4a8', '#ffc9c2')}</g></g>` +
+      `<g transform="translate(1080 306)"><g class="x-brinca" style="animation-delay:-.9s">${rana('#ef4444', '#ffb4a8', '#ffc9c2')}</g></g>` +
+      `<g transform="translate(890 268)"><g class="x-brinca" style="animation-delay:-1.5s">${rana('#ffc81f', '#fff0a8', '#fff7cf')}${estrella(-66, -40, 0)}${estrella(68, -58, 1)}${estrella(62, 6, 2)}</g></g>` +
+      `<g transform="translate(985 92)">${red}</g>` +
+      texto('Red Frog', 50, 190, 128, { borde: 22, ola: true, color: ['#ff5a5a'] }) +
+      texto('Hunt', 50, 318, 128, { borde: 22, ola: true }),
+    { extra: '.x-brinca{transform-box:fill-box;transform-origin:50% 100%;animation:x-brinca 2.2s ease-in-out infinite}@keyframes x-brinca{0%,50%,100%{transform:none}8%,46%{transform:scale(1.14,.8)}26%{transform:translateY(-92px) scale(.94,1.1)}}.x-red{transform-origin:62px 128px;animation:x-red 2.2s ease-in-out infinite}@keyframes x-red{0%,100%{transform:rotate(16deg)}40%{transform:rotate(-26deg)}55%{transform:rotate(-20deg)}}.x-onda{transform-box:fill-box;transform-origin:50% 50%;animation:x-onda 2.4s ease-out infinite}@keyframes x-onda{from{transform:scale(.7);opacity:1}to{transform:scale(1.45);opacity:0}}' });
+}
+
+function redraw() {
+  // Un procesador que pinta: Redraw dibuja con la CPU
+  const patas = [30, 62, 94, 126]
+    .map((p) => `<path d="M${p}-16V176M-16 ${p}H176" stroke="${TINTA}" stroke-width="18" stroke-linecap="round"/><path d="M${p}-16V176M-16 ${p}H176" stroke="#ffd23f" stroke-width="8" stroke-linecap="round"/>`)
+    .join('');
+  const arco = [[ROSA, 0], [NARANJA, 17], ['#ffd23f', 34], [MENTA, 51], [CIELO, 68]]
+    .map(([c, d], i) => `<path class="x-pinta" style="animation-delay:${(i * 0.14).toFixed(2)}s" pathLength="100" stroke-dasharray="100" d="M${56 + d} 232A${170 - d} ${170 - d} 0 0 1 ${396 - d} 232" fill="none" stroke="${c}" stroke-width="18"/>`)
+    .join('');
+  const chip = `<g transform="translate(392 58)"><g class="x-flota">${patas}<rect width="160" height="160" rx="24" fill="${VIOLETA}" ${trazo(6)}/><rect x="24" y="30" width="112" height="88" rx="18" fill="#0c1230" ${trazo(5)}/><g class="x-parpadea"><rect x="46" y="50" width="17" height="28" rx="6" fill="${LIMA}"/><rect x="97" y="50" width="17" height="28" rx="6" fill="${LIMA}"/></g><path d="M64 92q16 13 32 0" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+<g class="x-pincel"><path d="M10 136L-46 78" stroke="${TINTA}" stroke-width="24" stroke-linecap="round"/><path d="M10 136L-46 78" stroke="${NARANJA}" stroke-width="12" stroke-linecap="round"/><path d="M-36 66q-10-34-40-30-4 32 26 44z" fill="${ROSA}" ${trazo(5)}/></g></g></g>`;
+  lienzo('redraw.svg', W, H, 'Redraw: un procesador pinta un arcoíris',
+    escena({ scene: 'volcano', palette: 'sunset', seed: 5 }, W, H) + arco + chip + nombre('Redraw'),
+    { extra: '.x-pinta{animation:x-pinta 5s ease-in-out infinite}@keyframes x-pinta{0%{stroke-dashoffset:100}35%,85%{stroke-dashoffset:0}100%{stroke-dashoffset:-100}}.x-pincel{transform-origin:10px 136px;animation:x-pincel .9s ease-in-out infinite alternate}@keyframes x-pincel{from{transform:rotate(-16deg)}to{transform:rotate(14deg)}}' });
+}
+
+function redrawCard() {
+  const tarjeta = (fondo, barra, adorno, i) =>
+    `<g class="x-carta" style="animation-delay:${-i * 1.5}s"><rect width="236" height="136" rx="16" fill="${fondo}" ${trazo(6)}/><path d="M3 110h230v10q0 13-13 13H16q-13 0-13-13z" fill="${barra}"/><rect x="22" y="26" width="118" height="17" rx="8" fill="#fff"/><rect x="22" y="54" width="92" height="11" rx="5" fill="#fff" opacity=".65"/><rect x="22" y="74" width="106" height="11" rx="5" fill="#fff" opacity=".65"/>${adorno}</g>`;
+  const cartas = [
+    tarjeta('#16213f', ROSA, `<circle cx="186" cy="56" r="27" fill="${LIMA}" ${trazo(5)}/>`, 0),
+    tarjeta('#0f9f78', '#ffd23f', `<path d="M186 26l10 20 22 3-16 16 4 22-20-11-20 11 4-22-16-16 22-3z" fill="#ffd23f" ${trazo(5)}/>`, 1),
+    tarjeta(VIOLETA, CIELO, `<path d="M186 88c-38-24-30-52-12-50 7 1 11 7 12 11 1-4 5-10 12-11 18-2 26 26-12 50z" fill="${ROSA}" ${trazo(5)}/>`, 2),
+  ].join('');
+  lienzo('redraw-card.svg', W, H, 'redraw-card: tarjetas de colores para compartir enlaces',
+    escena({ scene: 'candy', palette: 'day', seed: 4 }, W, H) + `<g transform="translate(322 74)">${cartas}</g>` + nombre('redraw-card', 62),
+    { extra: '.x-carta{transform-box:fill-box;transform-origin:50% 50%;animation:x-carta 4.5s ease-in-out infinite}@keyframes x-carta{0%{transform:translate(-44px,26px) rotate(-13deg) scale(.82);opacity:0}10%,30%{transform:rotate(-3deg);opacity:1}45%,62%{transform:translate(18px,-22px) rotate(8deg) scale(.9);opacity:1}78%,100%{transform:translate(64px,-76px) rotate(20deg) scale(.7);opacity:0}}@media(prefers-reduced-motion:reduce){.x-carta+.x-carta{transform:translate(14px,-16px) rotate(6deg)}}' });
+}
+
+function redSync() {
+  const jugador = (x, y, c, i) =>
+    `<g transform="translate(${x} ${y})"><g class="x-sinc"><path d="M-30 30v-24q0-32 30-32t30 32v24l-15-9-15 9-15-9z" fill="${c}" ${trazo(5)}/><g class="x-parpadea"><rect x="-15" y="-10" width="10" height="17" rx="4" fill="${TINTA}"/><rect x="5" y="-10" width="10" height="17" rx="4" fill="${TINTA}"/></g></g></g>`;
+  const centro = [448, 124];
+  const puestos = [[338, 62, CIELO], [558, 62, ROSA], [338, 190, LIMA], [558, 190, NARANJA]];
+  const cables = puestos
+    .map(([x, y, c], i) => `<path d="M${centro}L${x} ${y}" stroke="${TINTA}" stroke-width="13" stroke-linecap="round"/><path class="x-dato" style="animation-delay:-${i * 0.2}s" d="M${centro}L${x} ${y}" stroke="${c}" stroke-width="6" stroke-linecap="round" stroke-dasharray="12 16"/>`)
+    .join('');
+  const servidor = `<g transform="translate(${centro})"><rect x="-46" y="-62" width="92" height="124" rx="16" fill="#e5484d" ${trazo(6)}/>${[-44, -8, 28].map((y, i) => `<rect x="-32" y="${y}" width="64" height="25" rx="8" fill="#0c1230" ${trazo(4)}/><circle class="x-late" style="animation-delay:-${i * 0.4}s" cx="-17" cy="${y + 12.5}" r="5" fill="${LIMA}"/><path d="M0 ${y + 12.5}h20" stroke="#7f9bff" stroke-width="5" stroke-linecap="round"/>`).join('')}</g>`;
+  lienzo('red-sync.svg', W, H, 'red-sync: cuatro jugadores se mueven a la vez, unidos a un servidor',
+    escena({ scene: 'snow', palette: 'sunset', seed: 6 }, W, H) + cables + servidor + puestos.map(([x, y, c], i) => jugador(x, y, c, i)).join('') + nombre('red-sync'),
+    { extra: '.x-sinc{animation:x-sinc 1.1s ease-in-out infinite alternate}@keyframes x-sinc{from{transform:translateY(7px)}to{transform:translateY(-9px)}}.x-dato{animation:x-dato .8s linear infinite}@keyframes x-dato{to{stroke-dashoffset:-28}}' });
+}
+
+function redHttps() {
+  const hoja = (y, c, i) =>
+    `<g class="x-vuela" style="animation-delay:-${(i * 0.55).toFixed(2)}s"><path d="M-64 ${y + 14}h34M-76 ${y + 32}h42" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M-18 ${y}h30l16 16v34q0 6-6 6h-40q-6 0-6-6v-44q0-6 6-6z" fill="#fff" ${trazo(5)}/><path d="M-12 ${y + 24}h28M-12 ${y + 38}h20" stroke="${c}" stroke-width="6" stroke-linecap="round"/></g>`;
+  const candado = `<g transform="translate(440 38)"><g class="x-late"><path d="M-40 84V50q0-40 40-40t40 40v34" fill="none" stroke="${TINTA}" stroke-width="32"/><path d="M-40 84V50q0-40 40-40t40 40v34" fill="none" stroke="#c5cedb" stroke-width="18"/><rect x="-70" y="78" width="140" height="112" rx="26" fill="#ffc81f" ${trazo(6)}/><path d="M-52 102q3-10 15-11" fill="none" stroke="#fff3b0" stroke-width="7" stroke-linecap="round"/><g class="x-parpadea"><rect x="-32" y="112" width="15" height="25" rx="6" fill="${TINTA}"/><rect x="17" y="112" width="15" height="25" rx="6" fill="${TINTA}"/></g><path d="M-15 150q15 13 30 0" fill="none" ${trazo(6)}/></g></g>`;
+  lienzo('red-https.svg', W, H, 'red-https: archivos que pasan volando junto a un candado sonriente',
+    escena({ scene: 'castle', palette: 'night', seed: 3 }, W, H) + hoja(40, ROSA, 0) + hoja(108, CIELO, 1) + hoja(170, MENTA, 2) + candado + nombre('red-https'),
+    { extra: '.x-vuela{animation:x-vuela 1.9s cubic-bezier(.4,0,.7,1) infinite}@keyframes x-vuela{from{transform:translateX(-30px)}to{transform:translateX(700px)}}@keyframes x-late{from{transform:scale(.97)}to{transform:scale(1.05)}}' });
+}
+
 // ---------- Tren de tecnologías ----------
 
 function tren() {
@@ -252,7 +339,7 @@ function tren() {
     ['javascript', '#F7DF1E', '#172134'], ['typescript', '#3178C6'], ['react', '#0c1230', '#61DAFB'], ['vuedotjs', '#2f9e6e'],
     ['tailwindcss', '#0ea5d9'], ['sass', '#CC6699'], ['php', '#777BB4'], ['laravel', '#FF2D20'], ['wordpress', '#21759B'],
     ['nodedotjs', '#4a9c3f'], ['mysql', '#4479A1'], ['postgresql', '#4169E1'], ['git', '#F05032'], ['linux', '#FCC624', '#172134'],
-    ['docker', '#2496ED'], ['vercel', '#111827'], ['figma', '#a855f7'],
+    ['docker', '#2496ED'], ['vercel', '#111827'], ['figma', '#a855f7'], ['webassembly', '#654FF0'],
   ];
   const paso = 128;
   const locomotora = 250;
@@ -315,6 +402,11 @@ karuplan();
 qlinnt();
 ledsync();
 sitio();
+redFrog();
+redraw();
+redrawCard();
+redSync();
+redHttps();
 tren();
 cierre();
 botones();
